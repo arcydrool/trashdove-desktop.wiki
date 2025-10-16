@@ -9,15 +9,15 @@ Additional inspiration comes from the old media players like Winamp and ancient 
 ## First principles
 
 1. Information is kept away from the public
-> a. Cloud sharing should not happen on accident
-> b. Network interactions should be secured and unreadable to Bob
+  - Cloud sharing should not happen on accident
+  - Network interactions should be secured and unreadable to Bob
 2. Information should be organized (except where it contradicts with 1)
-> a. If you have to put in a disk or xd chip or external drive to see it, trashdove should know that
-> b. Yes, organize but you can't organize a readonly filesystem directly
+  - If you have to put in a disk or xd chip or external drive to see it, trashdove should know that
+  - Yes, organize but you can't organize a readonly filesystem directly
 3. Backups should be common and treated as information at rest (except where it contradicts with 1 or 2)
-> a. Better to a NAS or chip than to the cloud
-> b. Better an easily cracked password than nothing
-> c. Better locally than the cloud
+  - Better to a NAS or chip than to the cloud
+  - Better an easily cracked password than nothing
+  - Better locally than the cloud
 
 ## OMG what's so bad about the cloud ???
 
