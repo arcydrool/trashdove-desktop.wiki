@@ -9,12 +9,16 @@ Additional inspiration comes from the old media players like Winamp and ancient 
 ## First principles
 
 1. Information is kept away from the public
-  a. Cloud sharing should not happen on accident
-  b. Network interactions should be secured and unreadable to Bob
+> a. Cloud sharing should not happen on accident
+> b. Network interactions should be secured and unreadable to Bob
 2. Information should be organized (except where it contradicts with 1)
-  a. If you have to put in a disk or xd chip or external drive to see it, trashdove should know that
-  b. Yes, organize but you can't organize a readonly filesystem directly
+> a. If you have to put in a disk or xd chip or external drive to see it, trashdove should know that
+> b. Yes, organize but you can't organize a readonly filesystem directly
 3. Backups should be common and treated as information at rest (except where it contradicts with 1 or 2)
-  a. Better to a NAS or chip than to the cloud
-  b. Better an easily cracked password than nothing
-  c. Better locally than the cloud
+> a. Better to a NAS or chip than to the cloud
+> b. Better an easily cracked password than nothing
+> c. Better locally than the cloud
+
+## OMG what's so bad about the cloud ???
+
+Nothing, friend. Except that it's kind of in-public these days. You don't really want your personal pics in public. We're living in a society where state actors, such as police, can scan your saved files in the cloud. Most people don't save their files encrypted. I doubt you have anything important but wouldn't you rather they see nothing because there is nothing? So nothing is wrong with the cloud. It's just a bit more public than anyone should prefer.
