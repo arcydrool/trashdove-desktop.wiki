@@ -1,4 +1,5 @@
-
+Scan Interaction
+```mermaid
 sequenceDiagram
         actor Alice
         Alice->>Trashdove: Scan folder
@@ -12,3 +13,4 @@ sequenceDiagram
         Trashdove->>Trashdove: Apply metadata to files
         Media->Trashdove: End File List
         Trashdove->>Alice: Success
+```
